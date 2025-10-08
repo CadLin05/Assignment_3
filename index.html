@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href = "Assign_3.css">
+</head>
+<body>
+    
+    <div class = "top_container">
+        
+        <div  id ="ammo_box">
+           <!--<div class = "ammo" id="og_ammo" draggable = "false"</div></div>></div>--> 
+           <div class = "ammo" id = "og_ammo" draggable = "true"></div>
+            <div id = "ammo_count">0</div>
+        </div>
+        <div  id = "mth_prob_box"></div>
+        
+    </div>
+
+    <div id = "user_input_box">
+            <input id = "user_input" type = "text" placeholder="Enter answer">
+            <button id ="submit_btn">Submit</button>
+        </div>
+    <center>
+    <div class = "game_box_container" class = "centered">
+        <div class ="game_rect">
+            <div class = "lane" id= "game_rect_top">
+                <div class = "end left-end"></div>
+
+                <div class = "spawner" id = "top_cpu"></div>
+                
+                <div class = "ammo_path">
+                    <div class = "ammo_container"></div>
+                </div>
+                
+                <div class = "end right-end"></div>
+            </div>
+            <div class = "lane" id = "game_rect_bottom">
+                <div class = "end left-end"></div>
+
+                <div class = "spawner" id = "bottom_cpu"></div>
+                
+                <div class = "ammo_path">
+                    <div class = "ammo_container"></div>
+                </div>
+
+                <div class = "end right-end"></div>
+            </div>
+        </div>
+    </div>
+    </center>
+<script src = "Assign_3.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+Main Goal: Practice use of Javascript/HTML/CSS all together
+Description
+Create a single-player browser game where you face off against a computer.
+The game will use two rectangles as the playing field. Both the player and
+the computer will send circles into the rectangles from their respective sides
+with the goal of getting a circle to the other side.
+Parts
+
+    - The player will earn circles by solving random math problems
+        - Generate 2 random integers between 0 and 100(Done)
+        - Choose a random arethmetic operation (+, -, x, ÷) (done)
+
+    - The player will have an "ammo" rectangle that contains their current usable circles
+        - The player will be able to drag and drop these circles from the "ammo" rectangle to one of the two rectangles in the playing field
+        USE ONCLICK DRAG STUFF
+
+    - Circles will move automatically across the rectangle playing field that they are placed in
+        - The player's circles will start at the left most side and move right
+        - The computer's circles will start at the right most side and move left
+
+    - If a players circle collides with a computer's circle, they are both destroyed
+    - The computer automatically spawns circles every 3 seconds
+        - The computer should pic which Rectangle the circle spawns in using a 40/60 ratio, 40% spawn rate in the top rectangle and 60% in the bottom
+    - If the player's circle reaches the computers side of the rectangle, the player wins
+    - If the computer's circle reaches the players side of the rectangle, the computer wins
+
+Rubric
+    - Page contains two main rectangles: 1 (Done)
+    - Page contains "ammo" rectangle for the player: 1 (done)
+    - Randomly generates math problems with two integers and an arithmetic operator: 2 (done)
+    - Correclty solving the problem rewards the player with a new circle: 1 (done)
+    - The player can drag and drop a circle into one of the two rectangles: 2 (done)
+    - The player circle successfully moves to the right and the computer circle successfully moves to the left: 2 (done)
+    - Computer spawns a circle on the right side of a random rectangle every 3 seconds: 1 (done)
+    - The computer spawns a circle following the correct 40/60 ratio between the top and bottom rectangles: 2 (done)
+    - If a player's and computer's circles collide, they are both removed: 1 (done)
+    - The game ends if a player's circle reaches the right most side of one of the rectangles: 1 (done)
+    - The game ends if a computer's circle reaches the left most side of one of the rectangles: 1 (done)
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+    Need to do:
+
+    Make a function to house the math problem generation functions (done)
+        - will test validity
+            - with submit button 
+            - if input valid, adds to circle count
+            
+        - generating more functions (done)
+            - should just have to reference function on click of submit 
+
+    Make a function for dragging and dropping circle
+        - if circles = 0 cant drag
+
+    Function for cpu gameplay
+        - gonna have to search up
+        - have an invisible div act as a spawner 
+        - 40/60 ratio for choosing which one to spawn in 
+
+    Function for circles moving and collision
+        - gonna have to search up
+
+    Function for winning and losing
+        - if else statement
+            - if cpu circle reaches my spawner then alert message is you lose, game ends
+            - if my circle reaches their spawner then alert message is you lose, game ends
